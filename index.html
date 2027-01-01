@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEZ – Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-logo">
+            <a href="#">Shop<span>EZ</span></a>
+        </div>
+
+        <div class="nav-search">
+            <select aria-label="Category">
+                <option>All</option>
+                <option>Electronics</option>
+                <option>Books</option>
+                <option>Fashion</option>
+            </select>
+            <input type="text" placeholder="Search ShopEZ products...">
+            <button type="submit">🔍</button>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">Sign In<br><strong>Account</strong></a>
+            <a href="#">Returns<br><strong>& Orders</strong></a>
+            <a href="#" class="cart">🛒 Cart (0)</a>
+        </nav>
+    </header>
+
+    <!-- Sub-Navigation Bar -->
+    <nav class="sub-nav">
+        <a href="#">All</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#deals">Today's Deals</a>
+        <a href="#fashion">Fashion</a>
+        <a href="#books">Books</a>
+        <a href="#">Customer Service</a>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>New Year Sale is Live!</h1>
+            <p>Up to 50% off on Electronics, Books &amp; Essentials. Free delivery on your first order.</p>
+            <a href="#products" class="hero-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <main id="products" class="container">
+        <h2 class="section-title">Featured Products</h2>
+
+        <div class="product-grid">
+            <!-- Card 1 -->
+            <article class="product-card" id="electronics">
+                <div class="product-img bg-1">🎧</div>
+                <h3>Wireless Noise-Cancelling Headphones</h3>
+                <p class="rating">⭐⭐⭐⭐☆ (4.3)</p>
+                <p class="price">₹2,499 <span class="mrp">₹4,999</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="product-card">
+                <div class="product-img bg-2">⌨️</div>
+                <h3>Mechanical Gaming Keyboard (RGB)</h3>
+                <p class="rating">⭐⭐⭐⭐⭐ (4.7)</p>
+                <p class="price">₹1,899 <span class="mrp">₹3,499</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="product-card" id="deals">
+                <div class="product-img bg-3">⌚</div>
+                <h3>Smart Fitness Watch with AMOLED Display</h3>
+                <p class="rating">⭐⭐⭐⭐☆ (4.2)</p>
+                <p class="price">₹2,999 <span class="mrp">₹5,999</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="product-card" id="books">
+                <div class="product-img bg-4">📚</div>
+                <h3>Data Structures &amp; Algorithms in Python</h3>
+                <p class="rating">⭐⭐⭐⭐⭐ (4.8)</p>
+                <p class="price">₹549 <span class="mrp">₹899</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="product-card">
+                <div class="product-img bg-5">💻</div>
+                <h3>Laptop Stand – Ergonomic Aluminum</h3>
+                <p class="rating">⭐⭐⭐⭐☆ (4.4)</p>
+                <p class="price">₹799 <span class="mrp">₹1,499</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="product-card" id="fashion">
+                <div class="product-img bg-6">🎒</div>
+                <h3>Waterproof College Laptop Backpack (30L)</h3>
+                <p class="rating">⭐⭐⭐⭐☆ (4.5)</p>
+                <p class="price">₹1,199 <span class="mrp">₹2,299</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 7 -->
+            <article class="product-card">
+                <div class="product-img bg-7">🖱️</div>
+                <h3>Wireless Ergonomic Mouse</h3>
+                <p class="rating">⭐⭐⭐⭐☆ (4.3)</p>
+                <p class="price">₹649 <span class="mrp">₹1,299</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+
+            <!-- Card 8 -->
+            <article class="product-card">
+                <div class="product-img bg-8">🔌</div>
+                <h3>65W Fast USB-C GaN Charger</h3>
+                <p class="rating">⭐⭐⭐⭐⭐ (4.6)</p>
+                <p class="price">₹1,499 <span class="mrp">₹2,499</span></p>
+                <button class="add-btn">Add to Cart</button>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="back-to-top">Back to top</a>
+        <div class="footer-links">
+            <div>
+                <h4>Get to Know Us</h4>
+                <a href="#">About ShopEZ</a>
+                <a href="#">Careers</a>
+            </div>
+            <div>
+                <h4>Connect with Us</h4>
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+            </div>
+            <div>
+                <h4>Let Us Help You</h4>
+                <a href="#">Your Account</a>
+                <a href="#">Returns Centre</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2027 ShopEZ | Built by Abhisht Narayan for Web Designing Workshop</p>
+    </footer>
+
+</body>
+</html>
