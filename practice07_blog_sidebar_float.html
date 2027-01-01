@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Float Blog Layout</title>
+    <style>
+        header, footer { display: block; background: #333; color: #fff; text-align: center; padding: 12px; }
+        .main { float: left; width: 68%; background: #f4f4f4; padding: 15px; }
+        .sidebar { float: right; width: 28%; background: #ddd; padding: 15px; }
+        .clear { clear: both; }
+    </style>
+</head>
+<body>
+    <header><h1>My Tech Blog</h1></header>
+    <div class="main">
+        <h2>Learning CSS Float &amp; Clear</h2>
+        <p>This main article column floats to the left while the sidebar floats to the right.</p>
+    </div>
+    <aside class="sidebar">
+        <h3>Recent Posts</h3>
+        <ul>
+            <li>HTML Forms</li>
+            <li>Box Model</li>
+            <li>Flexbox Basics</li>
+        </ul>
+    </aside>
+    <div class="clear"></div>
+    <footer><p>&copy; 2027 Tech Blog</p></footer>
+</body>
+</html>
