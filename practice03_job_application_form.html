@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Job Application Form</title></head>
+<body>
+    <h1 align="center">Job Application Form</h1>
+    <hr>
+    <form method="post" action="apply.html">
+        <p><label>Applicant Name: </label><input type="text" name="applicant" placeholder="Full Name" required></p>
+        <p><label>Email: </label><input type="email" name="email" placeholder="you@example.com" required></p>
+        <p><label>Phone: </label><input type="tel" name="phone" placeholder="Phone number" required></p>
+        <p><label>Role: </label>
+            <select name="role" required>
+                <option value="">-- Select Role --</option>
+                <option value="frontend">Frontend Intern</option>
+                <option value="backend">Backend Intern</option>
+                <option value="qa">QA Tester</option>
+            </select>
+        </p>
+        <p><label>Experience (Years): </label><input type="number" name="exp" min="0" max="20"></p>
+        <p><label>Cover Letter: </label><br><textarea name="cover" rows="4" cols="40" placeholder="Write briefly about yourself" required></textarea></p>
+        <p><input type="submit" value="Submit Application"> <input type="reset" value="Clear"></p>
+    </form>
+</body>
+</html>
