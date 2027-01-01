@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Portal Navbar</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; background: #003366; color: #fff; padding: 14px 20px; position: relative; }
+        .brand { font-size: 1.3rem; font-weight: bold; }
+        .links { display: flex; list-style: none; }
+        .links li { margin-left: 18px; }
+        .links a { color: #fff; text-decoration: none; }
+        .toggle-icon { display: none; font-size: 1.8rem; cursor: pointer; }
+        #nav-check { display: none; }
+        @media (max-width: 768px) {
+            .links { display: none; position: absolute; top: 56px; left: 0; right: 0; background: #004080; flex-direction: column; text-align: center; padding: 10px 0; }
+            .links li { margin: 10px 0; }
+            .toggle-icon { display: block; }
+            #nav-check:checked + .toggle-icon + .links { display: flex; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">CampusPortal</div>
+        <input type="checkbox" id="nav-check">
+        <label for="nav-check" class="toggle-icon">&#9776;</label>
+        <ul class="links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Notices</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Faculty</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
