@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Photo Gallery</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f4f4f4; }
+        h2 { text-align: center; margin-bottom: 20px; }
+        .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+        .tile { background: #4a90e2; color: #fff; padding: 50px 10px; text-align: center; border-radius: 6px; font-weight: bold; }
+        @media (max-width: 1024px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .gallery { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <h2>Responsive Photo Grid</h2>
+    <div class="gallery">
+        <div class="tile">Photo 1</div>
+        <div class="tile">Photo 2</div>
+        <div class="tile">Photo 3</div>
+        <div class="tile">Photo 4</div>
+    </div>
+</body>
+</html>
