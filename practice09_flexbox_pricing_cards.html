@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Pricing Plans</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f7fa; padding: 20px; }
+        h2 { text-align: center; margin-bottom: 20px; }
+        .pricing { display: flex; flex-direction: row; justify-content: center; align-items: stretch; gap: 20px; flex-wrap: wrap; }
+        .plan { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 20px; width: 220px; text-align: center; }
+        .cost { font-size: 24px; font-weight: bold; color: #007bff; margin: 10px 0; }
+        p { font-size: 14px; color: #555; margin: 6px 0; }
+    </style>
+</head>
+<body>
+    <h2>Hosting Plans</h2>
+    <div class="pricing">
+        <div class="plan"><h3>Basic</h3><div class="cost">₹199/mo</div><p>1 Website</p><p>5 GB Storage</p></div>
+        <div class="plan"><h3>Pro</h3><div class="cost">₹499/mo</div><p>5 Websites</p><p>50 GB Storage</p></div>
+        <div class="plan"><h3>Enterprise</h3><div class="cost">₹999/mo</div><p>Unlimited Sites</p><p>200 GB Storage</p></div>
+    </div>
+</body>
+</html>
