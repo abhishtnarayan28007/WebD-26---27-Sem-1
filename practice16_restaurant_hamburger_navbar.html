@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Navbar</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; background: #8b0000; color: #fff; padding: 14px 20px; position: relative; }
+        .logo { font-size: 1.4rem; font-weight: bold; }
+        .menu { display: flex; list-style: none; }
+        .menu li { margin-left: 16px; }
+        .menu a { color: #fff; text-decoration: none; }
+        .burger { display: none; font-size: 1.8rem; cursor: pointer; }
+        #menu-box { display: none; }
+        @media (max-width: 768px) {
+            .menu { display: none; position: absolute; top: 56px; left: 0; right: 0; background: #a52a2a; flex-direction: column; text-align: center; padding: 10px 0; }
+            .menu li { margin: 8px 0; }
+            .burger { display: block; }
+            #menu-box:checked + .burger + .menu { display: flex; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">SpiceHub</div>
+        <input type="checkbox" id="menu-box">
+        <label for="menu-box" class="burger">&#9776;</label>
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Reservations</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
