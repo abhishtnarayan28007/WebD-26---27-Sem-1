@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Library Membership Form</title></head>
+<body>
+    <h1 align="center">Library Membership Registration</h1>
+    <hr>
+    <form method="post" action="submit.html">
+        <p><label>Full Name: </label><input type="text" name="name" placeholder="Enter full name" required></p>
+        <p><label>Email: </label><input type="email" name="email" placeholder="student@college.edu" required></p>
+        <p><label>Roll No: </label><input type="text" name="roll" placeholder="Enter roll number" required></p>
+        <p><label>Department: </label>
+            <select name="dept" required>
+                <option value="">-- Select --</option>
+                <option value="cse">CSE</option>
+                <option value="it">IT</option>
+                <option value="ece">ECE</option>
+            </select>
+        </p>
+        <p><label>Membership Type: </label>
+            <input type="radio" name="plan" value="semester" required> Semester
+            <input type="radio" name="plan" value="annual"> Annual
+        </p>
+        <p><label>Phone: </label><input type="tel" name="phone" placeholder="10-digit number" required></p>
+        <p><input type="submit" value="Apply"> <input type="reset" value="Clear"></p>
+    </form>
+</body>
+</html>
